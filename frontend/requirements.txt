@@ -1,0 +1,9 @@
+streamlit
+plotly
+requests
+streamlit-webrtc
+opencv-python-headless
+numpy
+pillow
+av
+streamlit-autorefresh
